@@ -1,0 +1,322 @@
+tag,pattern,cleaned_pattern
+sapaan,Halo,halo
+sapaan,Hai,hai
+sapaan,Selamat pagi,selamat pagi
+sapaan,Selamat siang,selamat siang
+sapaan,Selamat sore,selamat sore
+sapaan,Selamat malam,selamat malam
+sapaan,Apa kabar?,kabar
+sapaan,Tolong bantu saya,tolong bantu
+sapaan,Hay,hay
+sapaan,Hy,hy
+sapaan,Hallo,hallo
+sapaan,Hey,hey
+sapaan,Hola,hola
+sapaan,Hello,hello
+sapaan,Hai,hai
+sapaan,p,p
+sapaan,hai,hai
+sapaan,halo,halo
+sapaan,hay,hay
+sapaan,hai,hai
+sapaan,mikum,mikum
+sapaan,assamualaikaum,assamualaikaum
+sapaan,hi,hi
+gejala katarak,apa itu katarak?,katarak
+gejala katarak,Gejala katarak,gejala katarak
+gejala katarak,apa saja gejala katarak,gejala katarak
+gejala katarak,apa gejala katarak,gejala katarak
+gejala katarak,gejala katarak?,gejala katarak
+diagnosis katarak,Bagaimana katarak terdiagnosis?,katarak terdiagnosis
+diagnosis katarak,cara mendiagonosis katarak,mendiagonosis katarak
+diagnosis katarak,cara mengetahui katarak,katarak
+diagnosis katarak,gimana mengetahui katarak?,gimana katarak
+gejala awal katarak,Gejala awal katarak,gejala katarak
+gejala awal katarak,apa gejala awalnya?,gejala
+gejala awal katarak,apa tanda awal katarak?,tanda katarak
+gejala awal katarak,tanda awal katarak apa?,tanda katarak
+gejala awal katarak,gejala awal katarak?,gejala katarak
+kebutaan katarak,Bisakah katarak menyebabkan kebutaan?,katarak menyebabkan kebutaan
+kebutaan katarak,penyebab kebutaan katarak?,penyebab kebutaan katarak
+kebutaan katarak,apa bisa katarak menyebabkan kebutaan?,katarak menyebabkan kebutaan
+kebutaan katarak,katarak bisa buta?,katarak buta
+obat katarak,Bagaimana cara mengobati katarak?,mengobati katarak
+obat katarak,cara mengobati katarak,mengobati katarak
+obat katarak,obat katarak apa?,obat katarak
+obat katarak,apa obat katarak,obat katarak
+obat katarak,apa obat ampuh katarak?,obat ampuh katarak
+obat katarak,apa obat dari katarak?,obat katarak
+anak-anak katarak,Gejala katarak pada anak-anak,gejala katarak anakanak
+anak-anak katarak,gejala katarak pada anak?,gejala katarak anak
+anak-anak katarak,gejala katarak pada anak,gejala katarak anak
+anak-anak katarak,gejala katarak pada anak-anak,gejala katarak anakanak
+kambuh katarak,Apakah katarak bisa kambuh?,katarak kambuh
+kambuh katarak,katarak kambuh?,katarak kambuh
+kambuh katarak,apa katarak bisa kambuh?,katarak kambuh
+malam hari katarak,gimana Katarak dan penglihatan malam hari,gimana katarak penglihatan malam
+malam hari katarak,bagaimana penglihatan mata katarak dimalam hari?,penglihatan mata katarak dimalam
+malam hari katarak,apa yang dilihat orang katarak malam hari?,orang katarak malam
+mencegah katarak,Bagaimana pencegahan katarak?,pencegahan katarak
+mencegah katarak,apa saja cara mencegah katarak?,mencegah katarak
+mencegah katarak,cegah katarak,cegah katarak
+mencegah katarak,cara cegah katarak,cegah katarak
+gejala glaukoma,Apa itu glaukoma?,glaukoma
+gejala glaukoma,Gejala glaukoma,gejala glaukoma
+gejala glaukoma,apa saja gejala glaukoma,gejala glaukoma
+gejala glaukoma,apa gejala glaukoma,gejala glaukoma
+gejala glaukoma,gejala glaukoma?,gejala glaukoma
+diagnosis glaukoma,Bagaimana glaukoma terdiagnosis?,glaukoma terdiagnosis
+diagnosis glaukoma,cara mendiagonosis glaukoma,mendiagonosis glaukoma
+diagnosis glaukoma,cara mengetahui glaukoma,glaukoma
+diagnosis glaukoma,gimana mengetahui glaukoma?,gimana glaukoma
+nyeri glaukoma,Apakah glaukoma menyebabkan nyeri mata?,glaukoma menyebabkan nyeri mata
+nyeri glaukoma,nyeri pada mata itu glaukoma?,nyeri mata glaukoma
+nyeri glaukoma,nyeri mata,nyeri mata
+nyeri glaukoma,glaukoma menyebabkan nyeri?,glaukoma menyebabkan nyeri
+nyeri glaukoma,glaukoma menyebabkan nyeri,glaukoma menyebabkan nyeri
+mata kabur,Bisakah glaukoma menyebabkan mata kabur?,glaukoma menyebabkan mata kabur
+mata kabur,penyebab mata kabur glaukoma?,penyebab mata kabur glaukoma
+mata kabur,apa bisa glaukoma menyebabkan mata kabur?,glaukoma menyebabkan mata kabur
+mata kabur,glaukoma bisa mata kabur?,glaukoma mata kabur
+obat glaukoma,Bagaimana cara mengobati glaukoma?,mengobati glaukoma
+obat glaukoma,cara mengobati glaukoma,mengobati glaukoma
+obat glaukoma,obat glaukoma apa?,obat glaukoma
+obat glaukoma,apa obat glaukoma,obat glaukoma
+obat glaukoma,apa obat ampuh glaukoma?,obat ampuh glaukoma
+obat glaukoma,apa obat dari glaukoma?,obat glaukoma
+kacamata,apa kacamata bisa mengobati glaukoma,kacamata mengobati glaukoma
+kacamata,kacamata mencegah glaukoma?,kacamata mencegah glaukoma
+kacamata,kacamata dipakai penderita glaukoma bisa sembuh?,kacamata dipakai penderita glaukoma sembuh
+kacamata,glaukoma harus pake kacamata?,glaukoma pake kacamata
+faktor resiko,Apakah resiko glaukoma?,resiko glaukoma
+faktor resiko,apa akibat glaukoma,akibat glaukoma
+faktor resiko,apa saja faktor glaukoma?,faktor glaukoma
+sembuh glaukoma,apa glaukoma bisa disembuhkan?,glaukoma disembuhkan
+sembuh glaukoma,glaukoma bisa sembuh?,glaukoma sembuh
+sembuh glaukoma,apakah bisa sembuh dari glaukoma?,sembuh glaukoma
+mencegah glaukoma,Bagaimana pencegahan glaukoma?,pencegahan glaukoma
+mencegah glaukoma,apa saja cara mencegah glaukoma?,mencegah glaukoma
+mencegah glaukoma,cegah glaukoma,cegah glaukoma
+mencegah glaukoma,cara cegah glaukoma,cegah glaukoma
+pencegah masalah mata,apa bisa mencegah masalah mata?,mencegah mata
+pencegah masalah mata,apa saja cara mencegah masalah mata?,mencegah mata
+pencegah masalah mata,apa pencegah masalah mata?,pencegah mata
+pencegah masalah mata,apa pencegah penyakit mata,pencegah penyakit mata
+mata sehat,Bagaimana cara menjaga mata?,menjaga mata
+mata sehat,cara mata tetap sehat,mata sehat
+mata sehat,cara mata sehat selalu,mata sehat
+mata sehat,gimana caranya agar mata sehat?,gimana mata sehat
+tidur,Apakah tidur cukup berpengaruh pada mata?,tidur berpengaruh mata
+tidur,istirahat ngaruh ke mata?,istirahat ngaruh mata
+tidur,cukup tidur bagus buat mata?,tidur bagus mata
+makanan,apa makanan yang baik untuk mata?,makanan mata
+makanan,makanan apa aja buat mata sehat?,makanan aja mata sehat
+makanan,makan apa biar mata sehat?,makan biar mata sehat
+makanan,mata sehat harus makan apa?,mata sehat makan
+menjaga mata anak,Bagaimana cara menjaga mata anak?,menjaga mata anak
+menjaga mata anak,cara menjaga mata anak-anak,menjaga mata anakanak
+menjaga mata anak,cara menjaga mata anak,menjaga mata anak
+mata kering,apa cara cegah mata kering,cegah mata kering
+mata kering,cara mengatasi mata kering,mengatasi mata kering
+mata kering,mata kering cara cegahnya gimana?,mata kering cegahnya gimana
+periksa mata,apa penting periksa mata?,periksa mata
+periksa mata,periksa mata buat apa,periksa mata
+periksa mata,periksa mata penting?,periksa mata
+periksa mata,emang penting periksa mata?,emang periksa mata
+mata merah,apa cara cegah mata merah?,cegah mata merah
+mata merah,gimana cegah mata merah?,gimana cegah mata merah
+mata merah,apakah bisa mata merah dicegah?,mata merah dicegah
+tes mandiri,bagaimana melakukan tes penglihatan mandiri di rumah?,tes penglihatan mandiri rumah
+tes mandiri,apa saja tes penglihatan mandiri?,tes penglihatan mandiri
+tes mandiri,apa bisa melakukan tes penglihatan mandiri,tes penglihatan mandiri
+tes mandiri,apa tes penglihatan bisa dirumah?,tes penglihatan dirumah
+masalah penglihatan,apa tanda-tanda punya masalah penglihatan?,tandatanda penglihatan
+masalah penglihatan,apa tanda anak ada masalah penglihatan,tanda anak penglihatan
+masalah penglihatan,apa tanya masalah penglihatan anak?,penglihatan anak
+usia,Apakah tes mandiri cocok untuk semua usia?,tes mandiri cocok usia
+usia,tes mandiri untuk siapa?,tes mandiri
+usia,untuk siapa tes penglihatan mandiri?,tes penglihatan mandiri
+kelelahan mata,kelelahan mata,kelelahan mata
+kelelahan mata,bagaimana cara mengurangi kelelahan mata?,mengurangi kelelahan mata
+kelelahan mata,cara mengurangi kelelahan mata,mengurangi kelelahan mata
+kacamata radiasi,apa kacamata radiasi bisa membantu?,kacamata radiasi membantu
+kacamata radiasi,apa kacamata radiasi bisa mengurangi masalah mata?,kacamata radiasi mengurangi mata
+kacamata radiasi,manfaat menggunakan kacamata radiasi,manfaat kacamata radiasi
+memijat,Apakah memijat area mata bisa mengurangi kelelahan mata?,memijat area mata mengurangi kelelahan mata
+memijat,memijat mata bisa membantu kelelahan?,memijat mata membantu kelelahan
+memijat,bagaimana jika kita memijat area mata?,memijat area mata
+vitamin,apa manfaat vitamin bisa mengurangi kelelahan mata?,manfaat vitamin mengurangi kelelahan mata
+vitamin,vitamin buat mata bisa?,vitamin mata
+vitamin,konsumsi vitamin bisa membantu kesehatan mata?,konsumsi vitamin membantu kesehatan mata
+vitamin,manfaat vitamin buat mata apa?,manfaat vitamin mata
+cahaya,apa membaca di cahaya redup berbahaya?,membaca cahaya redup berbahaya
+cahaya,apa efek membaca di cahaya redup?,efek membaca cahaya redup
+cahaya,apa yang terjadi kita membaca di cahaya redup?,membaca cahaya redup
+rokok,rokok mempengaruhi mata?,rokok mempengaruhi mata
+rokok,gimana rokok mempengaruhi mata?,gimana rokok mempengaruhi mata
+rokok,merokok berpengaruh ke kesehatan mata?,merokok berpengaruh kesehatan mata
+rokok,rokok menyebabkan masalah mata?,rokok menyebabkan mata
+alkohol,alkohol memperngaruhi mata?,alkohol memperngaruhi mata
+alkohol,apa alkohol mempengaruhi kesehatan mata?,alkohol mempengaruhi kesehatan mata
+alkohol,alkohol penyebab masalah mata?,alkohol penyebab mata
+pola,Apakah pola makan mempegaruhi kesehatan mata?,pola makan mempegaruhi kesehatan mata
+pola,bagaimana pola makan yang baik untuk  mata?,pola makan mata
+pola,apa yang harus dikomsumsi untuk mata sehat?,dikomsumsi mata sehat
+kafein,apa kafein penyebab masalah mata?,kafein penyebab mata
+kafein,kafein menyebabkan masalah mata?,kafein menyebabkan mata
+kafein,konsumsi kafein bisa mengganggu kesehatan mata?,konsumsi kafein mengganggu kesehatan mata
+kafein,dampak buruk kafein ke mata,dampak buruk kafein mata
+makanan,apa makanan yang bisa membantu kesehatan mata?,makanan membantu kesehatan mata
+makanan,makanan apa saja yang baik untuk mata?,makanan mata
+makanan,apa makanan untuk mata sehat?,makanan mata sehat
+pola makan,apa pola makan yang baik?,pola makan
+pola makan,cara pola makan baik,pola makan
+pola makan,pola makan baik kaya apa?,pola makan kaya
+masalah mata,apa masalah mata lansia?,mata lansia
+masalah mata,apa masalah mata umum pada lansia?,mata lansia
+masalah mata,apa masalah mata pada lansia?,mata lansia
+masalah mata,masalah mata lansia,mata lansia
+katarak lansia,bagaimana mengobati mata lansia?,mengobati mata lansia
+katarak lansia,apa obat katarak?,obat katarak
+katarak lansia,cara mengobati katarak?,mengobati katarak
+cegah glaukoma,Apakah glaukoma bisa dicegah?,glaukoma dicegah
+cegah glaukoma,bagaimana mencegah glaukoma?,mencegah glaukoma
+cegah glaukoma,apa yang harus dilakukan untuk mencegah glaukoma?,mencegah glaukoma
+terapi,apa ada terapi mata?,terapi mata
+terapi,terapi mata gimana?,terapi mata gimana
+terapi,apa terapi mata bisa mengurangi masalah mata?,terapi mata mengurangi mata
+terapi,terapi mata bisa mengatasi masalah mata?,terapi mata mengatasi mata
+menjaga,cara menjaga mata lansia,menjaga mata lansia
+menjaga,bagaimana menjaga mata lansia?,menjaga mata lansia
+menjaga,gimana menjaga mata lansia?,gimana menjaga mata lansia
+menjaga,gimana menjaga mata,gimana menjaga mata
+masalah mata,apa masalah mata lansia?,mata lansia
+masalah mata,apa masalah mata umum pada lansia?,mata lansia
+masalah mata,apa masalah mata pada lansia?,mata lansia
+masalah mata,masalah mata lansia,mata lansia
+katarak lansia,bagaimana mengobati mata lansia?,mengobati mata lansia
+katarak lansia,apa obat katarak?,obat katarak
+katarak lansia,cara mengobati katarak?,mengobati katarak
+alergi mata,apa tanda alergi mata?,tanda alergi mata
+alergi mata,alergi pada mata,alergi mata
+alergi mata,tanda-tanda alergi mata,tandatanda alergi mata
+alergi mata,apa tanda-tanda alergi mata,tandatanda alergi mata
+perbedaan,apa perbedaan alergi dan infeksi mata?,perbedaan alergi infeksi mata
+perbedaan,apa alergi dan infeksi mata itu sama?,alergi infeksi mata
+perbedaan,apa yang dimaksud alergi dan infeksi mata?,alergi infeksi mata
+perbedaan,perbedaan infeksi dan alergi mata,perbedaan infeksi alergi mata
+obat,obat alergi mata,obat alergi mata
+obat,apa obat alergi mata,obat alergi mata
+obat,obat alergi harus sesuai resep dokter?,obat alergi sesuai resep dokter
+obat,gimana kalo obat tanpa resep dokter?,gimana kalo obat resep dokter
+cegah alergi,cara mencegah alergi?,mencegah alergi
+cegah alergi,apa yang harus dihindari untuk mencegah alergi,dihindari mencegah alergi
+cegah alergi,alergi dicegah dengan apa?,alergi dicegah
+relaksasi,relaksasi mata?,relaksasi mata
+relaksasi,bagaimana cara relaksasi mata?,relaksasi mata
+relaksasi,apa relaksasi mata,relaksasi mata
+relaksasi,relaksasi mata gimana?,relaksasi mata gimana
+kompres,bagaimana dengan kompres mata?,kompres mata
+kompres,apakah kompres mata mambantu?,kompres mata mambantu
+kompres,kompres mata membantu kesehatan mata?,kompres mata membantu kesehatan mata
+otot mata,otot mata?,otot mata
+otot mata,gerakan mata bisa mereksasi otot mata?,gerakan mata mereksasi otot mata
+otot mata,gerakan mata buat apa,gerakan mata
+otot mata,menggerakan mata bisa menjadi relaksasi mata?,menggerakan mata relaksasi mata
+meditasi,meditasi mata,meditasi mata
+meditasi,cara meditasi mata,meditasi mata
+meditasi,apa mata bisa dimeditasi?,mata dimeditasi
+meditasi,buat apa meditasi mata,meditasi mata
+menular,penyakit mata menular,penyakit mata menular
+menular,apa penyakit mata yang menular?,penyakit mata menular
+menular,penyakit mata bisa nular?,penyakit mata nular
+menular,penyakit mata apa yang menular,penyakit mata menular
+menjaga diri,gimana menjaga diri dari penyakit mata yang menular?,gimana menjaga penyakit mata menular
+obat tetes,obat tetes mata,obat tetes mata
+obat tetes,obat tetes mata bisa mencegah masalah mata?,obat tetes mata mencegah mata
+obat tetes,apa obat tetes efektif mencegah masalah mata,obat tetes efektif mencegah mata
+obat tetes,manfaat obat tetes mata,manfaat obat tetes mata
+kesehatan mata,cek mata,cek mata
+kesehatan mata,gimana cara cek kesehatan mata,gimana cek kesehatan mata
+kesehatan mata,cara cek kesehatan mata,cek kesehatan mata
+kesehatan mata,cek mata dimana?,cek mata dimana
+kesehatan mata,penyakit mata ceknya gimana,penyakit mata ceknya gimana
+aplikasi,apakah ada aplikasi cek kesehatan mata?,aplikasi cek kesehatan mata
+aplikasi,ada ga aplikasi kesehatan mata?,ga aplikasi kesehatan mata
+aplikasi,aplikasi kesehatan mata,aplikasi kesehatan mata
+aplikasi,aplikasi cek kesehatan mata,aplikasi cek kesehatan mata
+aplikasi diagnosis,aplikasi diagnosis mata,aplikasi diagnosis mata
+aplikasi diagnosis,apa aplikasi diagnosis kesehatan mata,aplikasi diagnosis kesehatan mata
+aplikasi diagnosis,diagnosis mata gimana caranya,diagnosis mata gimana
+siapa,siapa pembuatmu?,pembuatmu
+siapa,yang membuatmu siapa?,membuatmu
+siapa,kamu buatan siapa,buatan
+EyeU,EyeU,eyeu
+EyeU,apa itu EyeU,eyeu
+EyeU,EyeU aplikasi apa?,eyeu aplikasi
+EyeU,EyeU buat apa?,eyeu
+EyeU,aplikasi EyeU aplikasi apa,aplikasi eyeu aplikasi
+kelebihan,kelebihan EyeU,kelebihan eyeu
+kelebihan,apa kelebihan EyeU,kelebihan eyeu
+kelebihan,Apa hebatnya Eye?,hebatnya eye
+kelebihan,apa kelebihan EyeU dibanding yang lain?,kelebihan eyeu dibanding
+rutin,pemeriksaan mata harus rutin?,pemeriksaan mata rutin
+rutin,mengapa harus rutin periksa mata?,rutin periksa mata
+rutin,rutin periksa mata,rutin periksa mata
+sering,seberapa sering periksa mata?,periksa mata
+sering,periksa mata berapa kali?,periksa mata kali
+waktu,berapa lama periksa mata,periksa mata
+waktu,waktu periksa mata,periksa mata
+waktu,berapa lama pemeriksaan mata,pemeriksaan mata
+konsultasi,konsultasi mata,konsultasi mata
+konsultasi,dimana konsultasi mata?,dimana konsultasi mata
+konsultasi,konsultasi mata ke siapa?,konsultasi mata
+konsultasi,konsultasi mata kemana?,konsultasi mata kemana
+diabetes,hubungan diabetes dengan mata,hubungan diabetes mata
+diabetes,diabetes bisa menyebabkan masalah mata?,diabetes menyebabkan mata
+diabetes,diabetes ke kesehatan mata,diabetes kesehatan mata
+mata,diabetes mempengaruhi kesehatan mata,diabetes mempengaruhi kesehatan mata
+mata,gimana bisa diabetes mempengaruhi kesehatan mata,gimana diabetes mempengaruhi kesehatan mata
+edukasi,edukasi mata,edukasi mata
+edukasi,edukasi mata penting?,edukasi mata
+edukasi,apa pentingnya edukasi kesehatan mata,edukasi kesehatan mata
+['manfaat edukasi'],manfaat edukasi,manfaat edukasi
+['manfaat edukasi'],apa manfaat edukasi,manfaat edukasi
+['manfaat edukasi'],edukasi buat apa?,edukasi
+kesadaran,kesadaran masyarakat,kesadaran masyarakat
+kesadaran,cara meningkatkan kesadaran,meningkatkan kesadaran
+kesadaran,meningkatkan kesadaran kesehatan mata,meningkatkan kesadaran kesehatan mata
+mengabaikan,kenapa orang mengabaikan kesehatan mata?,orang mengabaikan kesehatan mata
+mengabaikan,mengabaikan kesehatab mata,mengabaikan kesehatab mata
+mengabaikan,kesehatan mata diabaikan,kesehatan mata diabaikan
+mengabaikan,kenapa orang-orang mengabaikan kesehatan mata,orangorang mengabaikan kesehatan mata
+terima kasih,terima kasih,terima kasih
+terima kasih,makasih ya,makasih ya
+terima kasih,makasih,makasih
+terima kasih,makasih jawabanya,makasih jawabanya
+terima kasih,mantap,mantap
+terima kasih,matur nuwun,matur nuwun
+terima kasih,terima kasih banyak,terima kasih
+terima kasih,Terima kasih,terima kasih
+terima kasih,Thanks,thanks
+terima kasih,Thank you,thank you
+terima kasih,Itu membantu,membantu
+terima kasih,"Luar biasa, terima kasih",terima kasih
+terima kasih,Terima kasih telah membantu saya,terima kasih membantu
+terima kasih,"Ok, terima kasih",ok terima kasih
+terima kasih,makasih,makasih
+terima kasih,terimakasih,terimakasih
+terima kasih,thq,thq
+kamu,nama mu siapa,nama mu
+kamu,siapa namamu,namamu
+kamu,apa namamu,namamu
+kamu,nama kamu,nama
+kamu,nama kamu siapa?,nama
+tidak,ga ada,ga
+tidak,bye,bye
+tidak,googbye,googbye
+tidak,oke cukup,oke
+tidak,ga ada pertanyaan lagi,ga
+tidak,ga ada,ga
+tidak,ga ada terima kasih,ga terima kasih
+tidak,tidak ada teri makasih,teri makasih
